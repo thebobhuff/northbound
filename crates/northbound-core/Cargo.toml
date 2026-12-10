@@ -1,0 +1,16 @@
+[package]
+name = "northbound-core"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+serde = { workspace = true }
+serde_json = { workspace = true }
+chrono = { workspace = true }
+anyhow = { workspace = true }
+async-trait = { workspace = true }
+rusqlite = { version = "0.32", features = ["bundled"] }
+ammonia = "4"
+scraper = "0.20"
+ego-tree = "0.6"

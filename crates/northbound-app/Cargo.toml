@@ -1,0 +1,20 @@
+[package]
+name = "northbound-app"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[[bin]]
+name = "northbound"
+path = "src/main.rs"
+
+[dependencies]
+northbound-core = { path = "../northbound-core" }
+serde = { workspace = true }
+serde_json = { workspace = true }
+chrono = { workspace = true }
+anyhow = { workspace = true }
+eframe = "0.29"
+egui = "0.29"
+toml = "0.8"
+image = { version = "0.25", default-features = false, features = ["png"] }

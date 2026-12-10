@@ -1,0 +1,11 @@
+# Northbound theme — High Contrast (accessibility)
+name = "High Contrast"
+base = "dark"
+background = "#000000"
+panel = "#000000"
+text = "#FFFFFF"
+muted_text = "#E8E8E8"
+accent = "#FFD500"
+selection = "#0047AB"
+unread_dot = "#FFD500"
+warning = "#FF9F1C"

@@ -1,0 +1,18 @@
+[package]
+name = "northbound-mcp"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[[bin]]
+name = "northbound-mcp"
+path = "src/main.rs"
+
+[dependencies]
+northbound-core = { path = "../northbound-core" }
+serde = { workspace = true }
+serde_json = { workspace = true }
+chrono = { workspace = true }
+anyhow = { workspace = true }
+tokio = { workspace = true }
+axum = "0.8"
