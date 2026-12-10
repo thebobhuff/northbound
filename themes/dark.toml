@@ -1,0 +1,11 @@
+# Northbound theme — Dark
+name = "Dark"
+base = "dark"
+background = "#17181C"
+panel = "#1F2026"
+text = "#ECECF1"
+muted_text = "#9A9AA5"
+accent = "#6E9BFF"
+selection = "#2C3E66"
+unread_dot = "#6E9BFF"
+warning = "#E0A458"

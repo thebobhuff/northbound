@@ -1,0 +1,11 @@
+# Northbound theme — Warm (paper / sepia accent theme)
+name = "Warm"
+base = "light"
+background = "#FAF3E7"
+panel = "#FFF9EF"
+text = "#33261A"
+muted_text = "#8A7460"
+accent = "#C2501E"
+selection = "#F3DFC8"
+unread_dot = "#C2501E"
+warning = "#9C5700"

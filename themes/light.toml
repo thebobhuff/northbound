@@ -1,0 +1,14 @@
+# Northbound theme — Light
+# Themes are data files, not code. Copy this file, change the colors, drop it
+# in a `themes/` folder next to the app (or in the app bundle's Resources),
+# and it appears in the theme picker. All colors are #RRGGBB.
+name = "Light"
+base = "light"          # "light" or "dark" — picks egui's base widget styling
+background = "#F7F7F5"
+panel = "#FFFFFF"
+text = "#1B1B1F"
+muted_text = "#6E6E76"
+accent = "#0B5FFF"
+selection = "#DCE8FF"
+unread_dot = "#0B5FFF"
+warning = "#B25E00"
